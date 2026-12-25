@@ -21,7 +21,7 @@ The app stayed available after I stopped one web server.
 
 ### Network
 ![VPC](screenshots/01-vpc.png)
-![Subnets](screenshots/02-subnets.png)
+![Subnets](screenshots/02-subnet.png)
 ![Public route table](screenshots/03-public-route-table.png)
 ![Private route table](screenshots/04-private-route-table.png)
 
